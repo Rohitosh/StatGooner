@@ -21,8 +21,8 @@ StatGooner is a sports statistics tracking platform that helps you manage player
 
 1. Clone the repository
 git clone
-https://github.com/your-username/statgooner.git
-cd statgooner
+
+    cd statgooner
 
 2. Install dependencies
 npm install
